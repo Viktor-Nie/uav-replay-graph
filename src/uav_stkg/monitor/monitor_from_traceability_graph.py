@@ -1,4 +1,4 @@
-"""Graph-bound v33 replay using the formal precision-aware monitor entry.
+"""Graph-bound replay using the formal precision-aware monitor entry.
 
 The frozen graph gate remains a separate acceptance step. This reader checks
 unambiguous signal and parameter-role bindings when instantiating an accepted

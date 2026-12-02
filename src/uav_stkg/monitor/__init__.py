@@ -1,1 +1,1 @@
-"""Versioned v33 sampled-observation monitor and exact-input adapter."""
+"""Sampled-observation monitor and exact-input adapter."""

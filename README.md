@@ -29,6 +29,6 @@ Open `results/core/receipt.json` to check the results for 354 graph variants and
 python work/study/reproduce.py --output results/full
 ```
 
-Choose a new output directory for each run. Both commands use the supplied data and saved model outputs. For the optional raw-log runs, read `research/real_replay/SOURCE_INPUTS.md` inside the study archive. The [graph and monitor source](src/uav_stkg) is also available to browse here.
+Choose a new output directory for each run. Both commands use the supplied data and saved model outputs. For the optional raw-log runs, read `research/real_replay/SOURCE_INPUTS.md` inside the study archive. Browse the [graph checks and runtime monitor](src/uav_stkg) here. The study archive includes the regression suites and their fixtures.
 
 The three bundled IDF_DS telemetry files come from Cesar Garcia Gascon and contributors and retain their CC BY 4.0 terms. Full attribution and the source-file manifest are included with the data in the study archive. [IDF_DS dataset](https://doi.org/10.5281/zenodo.16992976) · [License](https://creativecommons.org/licenses/by/4.0/)

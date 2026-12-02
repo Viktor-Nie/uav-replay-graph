@@ -1,4 +1,4 @@
-"""Formal v33 monitor entry: exact source time, unchanged FIFO semantics.
+"""Sampled monitor with exact source timestamps and FIFO obligation handling.
 
 Existing DataFrame callers and specification/result fields remain supported.
 For exact timestamps, the old time fields are restored to absolute float time;
